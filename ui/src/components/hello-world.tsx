@@ -1,8 +1,7 @@
-import "@/styles/globals.css";
-import { type FC } from "react";
+import "@/styles/globals.css"; // Make sure to import the global css file so it is included in the bundle
 import { createRoot } from "react-dom/client";
 
-const HelloWorld: FC = () => {
+function HelloWorld() {
   return (
     <section className="p-6 rounded-lg border border-dashed border-slate-300 bg-white shadow-sm">
       <h2 className="text-lg font-semibold text-slate-900">Hello from Bun!</h2>
@@ -11,6 +10,6 @@ const HelloWorld: FC = () => {
       </p>
     </section>
   );
-};
+}
 
-createRoot(document.getElementById("root")!).render(<HelloWorld />);
+createRoot(document.getElementById("hello-world-root")!).render(<HelloWorld />);
