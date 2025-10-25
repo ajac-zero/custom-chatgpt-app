@@ -1,8 +1,12 @@
+import os
+
+import uvicorn
+
+from .server import app
+
+
 def main() -> None:
-    import uvicorn
+    host = os.getenv("HOST", "127.0.0.1")
+    port = int(os.getenv("PORT", 8000))
 
-    from .server import mcp
-
-    app = mcp.streamable_http_app()
-
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host=host, port=port)

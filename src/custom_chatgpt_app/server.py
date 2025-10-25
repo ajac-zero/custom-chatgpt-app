@@ -112,3 +112,5 @@ async def _call_tool_request(req: types.CallToolRequest) -> types.ServerResult:
 
 
 mcp._mcp_server.request_handlers[types.CallToolRequest] = _call_tool_request
+
+app = mcp.streamable_http_app()

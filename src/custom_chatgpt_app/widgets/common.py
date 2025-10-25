@@ -78,7 +78,7 @@ class Widget[I: BaseModel, O: BaseModel]:
         return types.EmbeddedResource(
             type="resource",
             resource=types.TextResourceContents.model_construct(
-                uri=self.template_uri,
+                uri=AnyUrl(self.template_uri),
                 mimeType=MIME_TYPE,
                 text=self.html,
                 title=self.title,

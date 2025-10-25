@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 from .common import Widget
 
 COMPONENT_NAME = "calculator"
-VERSION = "0.0.2"
+VERSION = "0.0.3"
 
 JS = Path(f"ui/dist/{COMPONENT_NAME}.js").read_text()
 CSS = Path(f"ui/dist/{COMPONENT_NAME}.css").read_text()

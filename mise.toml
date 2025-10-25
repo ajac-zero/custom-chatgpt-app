@@ -1,0 +1,10 @@
+[tools]
+node = "23.11.0"
+uv = "0.9.5"
+
+[tasks.build]
+run = 'npm run build'
+dir = 'ui'
+
+[tasks.dev]
+run = 'uv run uvicorn --reload --reload-include "ui/dist/*" custom_chatgpt_app.server:app'
